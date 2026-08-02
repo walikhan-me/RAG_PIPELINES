@@ -1,0 +1,30 @@
+car_rag/
+│
+├── app/
+│   ├── main.py                 # FastAPI entry point
+│   ├── config.py               # Configuration
+│   │
+│   ├── data/
+│   │   ├── mercedes.txt
+│   │   ├── toyota_corolla.txt
+│   │   └── tesla.txt
+│   │
+│   ├── rag/
+│   │   ├── ingest.py           # Read files & create embeddings
+│   │   ├── retriever.py        # Search relevant chunks
+│   │   ├── chunker.py          # Split text into chunks
+│   │   ├── embeddings.py       # Embedding model
+│   │   └── vector_store.py     # Chroma DB operations
+│   │
+│   ├── api/
+│   │   └── routes.py           # API endpoints
+│   │
+│   └── chroma_db/              # Vector database
+│
+├── requirements.txt
+└── README.md
+
+
+
+Dependentcies:
+pip install fastapi uvicorn sentence-transformers chromadb pypdf langchain langchain-community
